@@ -1,0 +1,25 @@
+# Git attributes for fitness tracker project
+
+# Handle line endings automatically
+* text=auto
+
+# Python files
+*.py text eol=lf
+
+# Markdown files
+*.md text eol=lf
+
+# YAML files
+*.yml text eol=lf
+
+# Text files
+*.txt text eol=lf
+
+# CSV files (data)
+*.csv text eol=lf
+
+# Binary files
+*.pkl binary
+*.png binary
+*.jpg binary
+*.jpeg binary
