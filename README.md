@@ -63,7 +63,7 @@ Stage 5 ─ Visualization ────── Confusion matrices, learning curves
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/fitness-tracker-ml.git
+git clone https://github.com/vik090/fitness-tracker-ml.git
 cd fitness-tracker-ml
 
 # Install dependencies
@@ -190,6 +190,10 @@ fitness-tracker-ml/
 | **Ensemble Stacking** | **99.38%** | 99.46% |
 | Random Forest | 99.17% | 99.33% |
 | Neural Network | 99.17% | 98.23% |
+
+### Evaluation note
+
+These scores are likely optimistic. The data was split at the level of 200 ms windows rather than by participant, so neighbouring windows from the same set can appear in both training and test data, and SMOTE was applied before cross-validation, so synthetic samples can reach the validation folds. Leave-one-participant-out cross-validation with SMOTE inside each training fold (e.g. an imblearn Pipeline) would give a more realistic estimate for unseen users.
 
 ### Best Model — XGBoost Details
 
